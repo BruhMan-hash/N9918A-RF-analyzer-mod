@@ -1,0 +1,13 @@
+name = "Keysight FieldFox N9918A";
+author = "BruhMan";
+tooltip = "FieldFox N9918A Microwave Analyzer";
+tooltipOwned = "FieldFox N9918A Microwave Analyzer";
+overview = "Realistic emulation of the Keysight N9918A FieldFox 26.5 GHz Microwave Analyzer for Arma 3, featuring SA, RTSA Density, CAT, NA (with Smith Chart), Channel Power Meter, Vector Voltmeter, Pulse Measurements, and TFAR/ACRE2 EW jamming integration.";
+actionName = "Workshop";
+action = "https://steamcommunity.com/sharedfiles/filedetails/?id=3858451764";
+picture = "logo_fieldfox_ca.paa";
+logo = "logo_fieldfox_ca.paa";
+logoOver = "logo_fieldfox_ca.paa";
+logoSmall = "logo_fieldfox_ca.paa";
+hideName = 0;
+hidePicture = 0;
